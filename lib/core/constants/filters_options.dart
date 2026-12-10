@@ -1,0 +1,48 @@
+const List<String> kFilterCategories = [
+  "Software Development",
+  "Data and AI",
+  "Cybersecurity and Networking",
+  "Cloud Computing and DevOps",
+  "UI/UX and Digital Design",
+  "Blockchain and Emerging Technologies",
+  "IT Management and Quality Assurance",
+];
+const List<String> kJobContractTypes = [
+  "CDI",
+  "CDD",
+  "Temps plein",
+  "Contrat al Karama",
+  "SIVP",
+];
+const List<String> kJobTypes = [
+  "Full Time",
+  "Part Time",
+  "Remote",
+  "internship",
+];
+const List<String> kGovernorates = [
+  "Ariana",
+  "Béja",
+  "Ben Arous",
+  "Bizerte",
+  "Gabès",
+  "Gafsa",
+  "Jendouba",
+  "Kairouan",
+  "Kasserine",
+  "Kebili",
+  "La Manouba",
+  "Le Kef",
+  "Mahdia",
+  "Médenine",
+  "Monastir",
+  "Nabeul",
+  "Sfax",
+  "Sidi Bouzid",
+  "Siliana",
+  "Sousse",
+  "Tataouine",
+  "Tozeur",
+  "Tunis",
+  "Zaghouan",
+];
